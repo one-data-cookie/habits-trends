@@ -5,6 +5,7 @@
 .vscode/
 output/
 AwesomeHabits.csv
+AwesomeHabitsBackup-2026-12-30.json
 raycast.sh
 
 # Python-generated files
